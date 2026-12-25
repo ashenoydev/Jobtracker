@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+
+    <!-- App title -->
+    <title>Job Tracker</title>
+
+    <!-- Cache-busting headers for index.html -->
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta http-equiv="Expires" content="0" />
+
+    <!-- Theme color — light mode -->
+    <meta name="theme-color" content="#5B4FED" media="(prefers-color-scheme: light)" />
+    <!-- Theme color — dark mode -->
+    <meta name="theme-color" content="#3D35A8" media="(prefers-color-scheme: dark)" />
+
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="/manifest.json?v=11" />
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png?v=11" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico?v=11" />
+
+    <!-- Apple Touch Icon (180x180, opaque) -->
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png?v=11" />
+
+    <!-- iOS status bar -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Job Tracker" />
+
+    <!-- Prevent FOUC with initial background -->
+    <style>
+      html {
+        background-color: #F8F7FF;
+      }
+      @media (prefers-color-scheme: dark) {
+        html {
+          background-color: #1A1625;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

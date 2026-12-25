@@ -1,0 +1,12 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Only allow authenticated requests from allowlisted emails.
+    // Replace these placeholder emails with your authorized user emails before deploying.
+    match /{document=**} {
+      allow read, write: if request.auth != null &&
+        (request.auth.token.email.lower() == 'user1@example.com' ||
+         request.auth.token.email.lower() == 'user2@example.com');
+    }
+  }
+}
